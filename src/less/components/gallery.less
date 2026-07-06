@@ -1,0 +1,81 @@
+.gallery-holder {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    figure {
+        margin: 0px;
+        background-color: @secondary-background-color;
+        border: 1px solid @border-color;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: @card-shadow;
+
+        img {
+            width: 100%;
+            height: 220px;
+            display: block;
+            object-fit: cover;
+        }
+
+        figcaption {
+            padding: 0.75rem;
+            font-weight: bold;
+            color: @primary-text-color;
+            border-top: 2px solid @accent-background-color;
+        }
+    }
+}
+
+.certificate-holder {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    .certificate {
+        display: flex;
+        gap: 1rem;
+        padding: 1rem;
+        background-color: @secondary-background-color;
+        border: 1px solid @border-color;
+        border-radius: 12px;
+        box-shadow: @card-shadow;
+
+        img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 1px solid @border-color;
+        }
+
+        h3 {
+            margin-top: 0px;
+            margin-bottom: 0.5rem;
+            color: @primary-text-color;
+        }
+
+        p {
+            margin: 0px;
+            color: @secondary-text-color;
+        }
+    }
+}
+
+@media (max-width: #break-points[tablet]) {
+    .gallery-holder,
+    .certificate-holder {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-holder {
+        .certificate {
+            flex-direction: column;
+
+            img {
+                width: 100%;
+                height: 180px;
+            }
+        }
+    }
+}

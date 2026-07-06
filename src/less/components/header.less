@@ -1,0 +1,51 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .standard_padding();
+    border-bottom: 1px solid @border-color;
+
+    section {
+        flex: 1;
+
+        h1 {
+            margin: 0px;
+            font-size: 1.4rem;
+            color: @accent-background-color;
+        }
+    }
+
+    nav {
+        ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            padding: 0px;
+            margin: 0px;
+
+            li {
+                a {
+                    display: inline-block;
+                    .standard_padding();
+                    text-align: center;
+                    text-decoration: none;
+                    color: @primary-text-color;
+                    border-radius: 7px;
+
+                    &:hover {
+                        background-color: rgba(193, 18, 31, 0.18);
+                        color: @accent-hover-color;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: #break-points[tablet]) {
+    header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
