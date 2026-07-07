@@ -20,7 +20,7 @@ function obtenerHtmlFiles() {
 }
 
 export default defineConfig({
-  base: "./",
+  base: process.env.DEPLOY_BASE_URL ?? "/",
   appType: "mpa",
   build: {
     outDir: "docs",
